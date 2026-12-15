@@ -1,0 +1,9 @@
+name: ChatCooldown
+version: '1.0.0'
+main: com.example.chatcooldown.ChatCooldownPlugin
+api-version: '1.21'
+description: Stops chat spam with a 3 second cooldown.
+permissions:
+  chatcooldown.bypass:
+    description: Lets a player skip the chat cooldown.
+    default: op
